@@ -1,4 +1,4 @@
-﻿
+
 <div align="center">
 
 <img src="assets/app.ico" width="96" alt="Dynamic Island Logo">
@@ -17,10 +17,10 @@ All accessible from a compact desktop island.
 ![Size](https://img.shields.io/badge/size-635%20KiB-success)
 ![RAM](https://img.shields.io/badge/idle%20RAM-12.63%20MiB-success)
 
-[Features](#features) â€¢
-[Installation](#installation) â€¢
-[Usage](#usage) â€¢
-[Performance](#performance) â€¢
+[Features](#features) •
+[Installation](#installation) •
+[Usage](#usage) •
+[Performance](#performance) •
 [Build from Source](#build-from-source)
 
 </div>
@@ -197,28 +197,28 @@ flowchart TD
 
 ```text
 dynamic-island/
-â”œâ”€â”€ assets/
-â”‚   â””â”€â”€ app.ico
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ main.rs
-â”‚   â”œâ”€â”€ artwork.rs
-â”‚   â”œâ”€â”€ audio.rs
-â”‚   â”œâ”€â”€ fullscreen.rs
-â”‚   â”œâ”€â”€ gpu.rs
-â”‚   â”œâ”€â”€ hardware.rs
-â”‚   â”œâ”€â”€ media.rs
-â”‚   â”œâ”€â”€ pomodoro.rs
-â”‚   â”œâ”€â”€ render_buffer.rs
-â”‚   â”œâ”€â”€ renderer.rs
-â”‚   â”œâ”€â”€ shortcuts.rs
-â”‚   â”œâ”€â”€ single_instance.rs
-â”‚   â””â”€â”€ theme.rs
-â”œâ”€â”€ build.rs
-â”œâ”€â”€ Cargo.toml
-â”œâ”€â”€ Cargo.lock
-â”œâ”€â”€ CHANGELOG.md
-â”œâ”€â”€ LICENSE
-â””â”€â”€ README.md
+├── assets/
+│   └── app.ico
+├── src/
+│   ├── main.rs
+│   ├── artwork.rs
+│   ├── audio.rs
+│   ├── fullscreen.rs
+│   ├── gpu.rs
+│   ├── hardware.rs
+│   ├── media.rs
+│   ├── pomodoro.rs
+│   ├── render_buffer.rs
+│   ├── renderer.rs
+│   ├── shortcuts.rs
+│   ├── single_instance.rs
+│   └── theme.rs
+├── build.rs
+├── Cargo.toml
+├── Cargo.lock
+├── CHANGELOG.md
+├── LICENSE
+└── README.md
 ```
 
 ### Module Responsibilities
