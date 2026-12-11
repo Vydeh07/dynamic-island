@@ -17,6 +17,8 @@ All accessible from a compact desktop island.
 ![Size](https://img.shields.io/badge/size-635%20KiB-success)
 ![RAM](https://img.shields.io/badge/idle%20RAM-12.63%20MiB-success)
 
+[![Download Dynamic Island](https://img.shields.io/badge/Download-Dynamic%20Island-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Vydeh07/dynamic-island/releases/latest/download/DynamicIsland.exe)
+
 [Features](#features) •
 [Installation](#installation) •
 [Usage](#usage) •
