@@ -44,6 +44,22 @@ Dynamic Island renders directly through Win32 and GDI.
 
 No Electron. No embedded browser. No mandatory installer.
 
+## Screenshots
+
+<div align="center">
+
+| Collapsed Island | System Dashboard |
+|:---:|:---:|
+| <img src="assets/screenshots/collapsed.png" width="400"> | <img src="assets/screenshots/dashboard.png" width="400"> |
+
+| Media Player | Pomodoro Timer |
+|:---:|:---:|
+| <img src="assets/screenshots/media.png" width="400"> | <img src="assets/screenshots/pomodoro.png" width="400"> |
+
+</div>
+
+---
+
 ## Features
 
 ### Native Desktop Interface
